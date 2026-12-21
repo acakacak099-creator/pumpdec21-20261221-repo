@@ -1,0 +1,1 @@
+Standing rule from the user (28 Nov 2026): work all free make.fun bounties, skip paid ones, follow the six-step workflow (scout, research rules/top board, build fresh code, test/mock-judge, verify all checks green, submit & learn), work autonomously and report only results. Scout found this free bounty after it opened; build a fresh original entry in this session.
